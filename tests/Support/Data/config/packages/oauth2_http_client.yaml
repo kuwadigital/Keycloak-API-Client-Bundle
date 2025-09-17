@@ -1,0 +1,13 @@
+oauth2_http_client:
+  default_auth: keycloak
+  auth:
+    keycloak:
+      token_url: "%env(KEYCLOAK_SERVER_PRIVATE_BASE_URL)%/realms/%env(resolve:KEYCLOAK_REALM)%/protocol/openid-connect/token"
+      client_id: "%env(KEYCLOAK_CLIENT_ID)%"
+      client_secret: "%env(KEYCLOAK_CLIENT_SECRET)%"
+      grant_type: "client_credentials"
+  http_services:
+    keycloakAdminRestApi:
+      base_uri: "%env(KEYCLOAK_SERVER_PRIVATE_BASE_URL)%"
+      auth: keycloak
+

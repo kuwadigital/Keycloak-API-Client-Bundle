@@ -1,0 +1,4 @@
+keycloak_api_client:
+  oauth2_http_client: '%env(string:OAUTH2_HTTP_CLIENT)%'
+  base_url: '%env(string:KEYCLOAK_BASE_URL)%' # e.g. http://keycloak.local
+  realm: '%env(string:KEYCLOAK_REALM)%' # e.g master or your custom realm

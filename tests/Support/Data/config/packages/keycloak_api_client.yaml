@@ -1,0 +1,2 @@
+keycloak_api_client:
+  oauth2_http_client: '%env(string:OAUTH2_HTTP_CLIENT)%'

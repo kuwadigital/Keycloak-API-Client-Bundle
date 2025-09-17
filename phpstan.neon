@@ -1,0 +1,10 @@
+parameters:
+    level: 0
+    paths:
+        - src
+        - tests
+    excludePaths:
+        - tests/_output/*
+        - tests/Support/_generated/*
+        - tests/Support/Data/*
+    ignoreErrors:

@@ -1,0 +1,10 @@
+{
+    "manifest_version": 1,
+    "bundles": {
+      "YourVendor\\KeycloakApiClient\\KeycloakApiClientBundle": ["all"]
+    },
+    "copy-from-recipe": {
+      "config/": "%CONFIG_DIR%/"
+    }
+}
+  

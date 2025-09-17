@@ -1,0 +1,4 @@
+var
+.bak
+.env.local
+!.gitignore

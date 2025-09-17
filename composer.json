@@ -1,0 +1,65 @@
+{
+    "name": "your-vendor/keycloak-api-client-bundle",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Vermont Nandjou",
+            "email": "kuwadigital2020@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "YourVendor\\KeycloakApiClient\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "YourVendor\\KeycloakApiClient\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "symfony": {
+            "allow-contrib": true
+        },
+        "branch-alias": {
+            "dev-master": "1.0-dev"
+        },
+    },
+    "require": {
+        "php": "^8.1",
+        "your-vendor/oauth2-http-client-bundle": "^1.0"
+    },
+    "require-dev": {
+        "codeception/codeception": "^5.0",
+        "codeception/module-asserts": "^3.0",
+        "codeception/module-doctrine": "^3.0",
+        "codeception/module-phpbrowser": "^3.0",
+        "codeception/module-rest": "^3.3",
+        "codeception/module-symfony": "^3.1",
+        "codeception/module-webdriver": "^4.0",
+        "ekino/phpstan-banned-code": "^1.0.0",
+        "nikic/php-parser": "^5.0.2",
+        "phpstan/extension-installer": "^1.0",
+        "phpstan/phpstan": "^1.0",
+        "phpstan/phpstan-symfony": "^1.0",
+        "phpstan/phpstan-doctrine": "^1.0.0",
+        "phpstan/phpstan-beberlei-assert": "^1.1.2",
+        "symplify/easy-coding-standard": "^12.1",
+        "symfony/dependency-injection": "^6.2|^6.4|^7.0",
+        "symfony/config": "^6.2|^6.4|^7.0",
+        "symfony/http-kernel": "^6.2|^6.4|^7.0",
+        "symfony/yaml": "^6.2|^6.4|^7.0",
+        "symfony/serializer": "^6.2|^6.4|^7.0",
+        "symfony/framework-bundle": "^6.2|^6.4|^7.0",
+        "symfony/http-client": "^6.2|^6.4|^7.0",
+        "symfony/serializer-pack": "^1.2",
+        "symfony/dotenv": "^6.2|^6.4|^7.0"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    },
+}

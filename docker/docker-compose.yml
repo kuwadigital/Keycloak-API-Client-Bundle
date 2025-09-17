@@ -1,0 +1,16 @@
+version: '3.7'
+
+services:
+  phpcli-service:
+    image: ${PRIVATE_DOCKER_REPO_URL}/${PHPCLI_DOCKERIMAGE}
+    environment:
+      COMPOSER_MEMORY_LIMIT: -1
+      USER_UID: ${USER_UID}
+      USER_GID: ${USER_GID}
+      COMPOSER_HOME: ${PHPCLI_COMPOSER_HOME_FOLDER}
+    volumes:
+      - ${PROJECT_SRC}:${PHPCLI_APP_PATH}:cached
+      - ${HOME}/.composer:${PHPCLI_COMPOSER_HOME_FOLDER}:cached
+      - ${HOME}/.ssh:/var/www/.ssh:ro 
+    extra_hosts:
+      - "${DOCKER_HOSTNAME}:host-gateway"
